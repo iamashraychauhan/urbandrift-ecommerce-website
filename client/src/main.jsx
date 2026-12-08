@@ -5,6 +5,9 @@ import App from './App';
 import { AuthProvider } from './context/AuthContext';
 import { CartProvider } from './context/CartContext';
 import './styles.css';
+import { installImageFallback } from './images';
+
+installImageFallback();
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>

@@ -2,13 +2,14 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { BRAND, BRAND_TAGLINE, CATEGORIES, label } from '../config';
 import { img } from '../api';
+import { LIFESTYLE } from '../images';
 import { useAuth } from '../context/AuthContext';
 import { useCart } from '../context/CartContext';
 import { BagIcon, ChevronIcon, CloseIcon, HeartIcon, MenuIcon, SearchIcon, UserIcon } from './Icons';
 
 const NAV = [
-  { key: 'women', label: 'Women', to: '/shop/women', promo: '/img/dresses/6d1f2a/1.svg', promoText: 'New season dresses' },
-  { key: 'men', label: 'Men', to: '/shop/men', promo: '/img/jackets/1f2a44/1.svg', promoText: 'Outerwear edit' },
+  { key: 'women', label: 'Women', to: '/shop/women', promo: LIFESTYLE.women, promoText: 'New season dresses' },
+  { key: 'men', label: 'Men', to: '/shop/men', promo: LIFESTYLE.men, promoText: 'Outerwear edit' },
 ];
 
 export default function Header() {

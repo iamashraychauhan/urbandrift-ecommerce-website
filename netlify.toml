@@ -1,0 +1,16 @@
+# Netlify: builds the React storefront. With no API connected, the store runs on the
+# built-in demo backend (catalogue, login, wishlist, checkout, admin all work).
+# To use the real Express + MongoDB API, deploy /server (e.g. Render) and set
+# VITE_API_URL in Netlify > Site settings > Environment variables.
+[build]
+  base = "client"
+  command = "npm install && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

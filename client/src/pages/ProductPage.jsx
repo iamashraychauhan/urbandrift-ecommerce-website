@@ -91,7 +91,7 @@ export default function ProductPage() {
             ))}
           </div>
           <div className="pdp-main-img">
-            <img src={img(images[active] || images[0])} alt={product.name} />
+            <img key={images[active] || images[0]} className="fade-in" src={img(images[active] || images[0])} alt={product.name} />
             {onSale && <span className="tag tag-sale big">Sale</span>}
           </div>
         </div>
